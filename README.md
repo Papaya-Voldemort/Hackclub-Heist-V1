@@ -1,3 +1,9 @@
+# Hackclub-Heist-V1
+This is a website for a Fictional YSWS event I would love to host!
+It would be a CTF cyber secuiry forward event but its not real (for now).
+Readme is kinda short but I used Svelte + Bun for the first time!
+
+
 # Svelte + TS + Vite
 
 This template should help get you started developing with Svelte and TypeScript in Vite.
@@ -45,4 +51,3 @@ If you have state that's important to retain within a component, consider creati
 import { writable } from 'svelte/store'
 export default writable(0)
 ```
-# Hackclub-Heist-V1
