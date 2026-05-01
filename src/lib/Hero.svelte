@@ -1,4 +1,6 @@
 <script>
+  import heroImage from '../assets/Hero.png'
+
   const ctaButtons = [
     { text: 'RSVP Now', style: 'primary' },
     { text: 'View Challenges', style: 'secondary' },
@@ -6,7 +8,7 @@
 </script>
 
 <section>
-  <div class="hero">
+  <div class="hero" style="background-image: url({heroImage})">
     <h1>Take a step into the past</h1>
     <p>Learn cybersecurity by actually hacking things.</p>
 
@@ -22,8 +24,6 @@
   .hero {
     width: 98%;
     height: 60vh;
-    /* background: linear-gradient(207deg, var(--primary), var(--secondary)); */
-    background-image: url('src/assets/Hero.png');
     border-radius: 12px;
 
     /* Alignment of inside elements */

@@ -1,11 +1,16 @@
 <script>
   import PrizeCard from './PrizeCard.svelte'
+  import yubikey from '../assets/yubikey5.webp'
+  import keyboard from '../assets/mechanicalKeyboard.webp'
+  import hackbox from '../assets/hackthebox.webp'
+  import raspi from '../assets/rasberrypi.webp'
+  import grants from '../assets/grants.png'
 
   const prizes = [
     {
       title: 'YubiKey 5 NFC',
       content: 'Keep all your cat pictures locked up :)',
-      url: 'src/assets/yubikey5.webp',
+      url: yubikey,
       value: '~8 Hours',
       bg: 'linear-gradient(135deg, #f4e4c1 0%, #e8d5a3 100%)',
       layout: 'hero',
@@ -13,7 +18,7 @@
     {
       title: 'Mechanical Keyboard',
       content: 'Click, clack!',
-      url: 'src/assets/mechanicalKeyboard.webp',
+      url: keyboard,
       value: '~16 Hours',
       bg: 'linear-gradient(135deg, #7eb5a6 0%, #5a9a8a 100%)',
       layout: 'topRight',
@@ -21,7 +26,7 @@
     {
       title: 'Hack The Box',
       content: '1 year of high quality hacking 0:',
-      url: 'src/assets/hackTheBox.webp',
+      url: hackbox,
       value: '~13 Hours',
       bg: 'linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%)',
       layout: 'topFarRight',
@@ -29,7 +34,7 @@
     {
       title: 'Raspberry Pi Kit',
       content: 'The speediest berry in the patch!',
-      url: 'src/assets/rasberrypi.webp',
+      url: raspi,
       value: '~10 Hours',
       bg: 'linear-gradient(135deg, #ffd6e0 0%, #ffb3c6 100%)',
       layout: 'middleRight',
@@ -37,7 +42,7 @@
     {
       title: 'HCB Grants',
       content: 'Buy anything! (kind of)',
-      url: 'src/assets/grants.png',
+      url: grants,
       value: '~5 Hours',
       bg: 'linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%)',
       layout: 'bottom',
